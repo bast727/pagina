@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Horario de Clases</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Horario Semanal de Clases</h1>
+
+    <form id="schedule-form">
+        <input type="text" id="subject" placeholder="Clase" required>
+        <select id="day">
+            <option value="Lunes">Lunes</option>
+            <option value="Martes">Martes</option>
+            <option value="Miércoles">Miércoles</option>
+            <option value="Jueves">Jueves</option>
+            <option value="Viernes">Viernes</option>
+            <option value="Sábado">Sábado</option>
+            <option value="Domingo">Domingo</option>
+        </select>
+        <input type="time" id="time" required>
+        <button type="submit">Agregar</button>
+    </form>
+
+    <div id="schedule-container">
+        <div class="day" data-day="Lunes">
+            <h2>Lunes</h2>
+            <ul id="list-Lunes"></ul>
+        </div>
+        <div class="day" data-day="Martes">
+            <h2>Martes</h2>
+            <ul id="list-Martes"></ul>
+        </div>
+        <div class="day" data-day="Miércoles">
+            <h2>Miércoles</h2>
+            <ul id="list-Miércoles"></ul>
+        </div>
+        <div class="day" data-day="Jueves">
+            <h2>Jueves</h2>
+            <ul id="list-Jueves"></ul>
+        </div>
+        <div class="day" data-day="Viernes">
+            <h2>Viernes</h2>
+            <ul id="list-Viernes"></ul>
+        </div>
+        <div class="day" data-day="Sábado">
+            <h2>Sábado</h2>
+            <ul id="list-Sábado"></ul>
+        </div>
+        <div class="day" data-day="Domingo">
+            <h2>Domingo</h2>
+            <ul id="list-Domingo"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
